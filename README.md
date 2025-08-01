@@ -22,6 +22,9 @@
   <a href="https://github.com/JaredCH/FileIndxr-by-Codecend/releases/latest">
     <img src="https://img.shields.io/github/v/release/JaredCH/FileIndxr-by-Codecend?style=for-the-badge&color=5d69bf" alt="Latest Release">
   </a>
+  <a href="https://github.com/JaredCH/FileIndxr-by-Codecend/releases">
+    <img src="https://img.shields.io/github/downloads/JaredCH/FileIndxr-by-Codecend/total?style=for-the-badge&color=28a745&logo=download" alt="Total Downloads">
+  </a>
    <a href="https://github.com/JaredCH/FileIndxr-by-Codecend/blob/main/LICENSE">
     <img src="https://img.shields.io/github/license/JaredCH/FileIndxr-by-Codecend?style=for-the-badge&color=41b883" alt="License">
   </a>
