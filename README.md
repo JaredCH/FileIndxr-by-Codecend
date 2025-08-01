@@ -9,25 +9,24 @@
     <br />
     <a href="https://www.codecend.com" target="_blank"><strong>Official Website</strong></a>
     ·
-    <a href="https://github.com/JaredCH/FileIndxr/issues">Report Bug</a>
+    <a href="https://github.com/JaredCH/FileIndxr-by-Codecend/issues">Report Bug</a>
     ·
-    <a href="https://github.com/JaredCH/FileIndxr/issues">Request Feature</a>
+    <a href="https://github.com/JaredCH/FileIndxr-by-Codecend/issues">Request Feature</a>
   </p>
-
 </div>
 
 <div align="center">
   <a href="https://www.codecend.com">
     <img src="https://img.shields.io/badge/Website-Codecend.com-blue?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website">
   </a>
-  <a href="https://github.com/JaredCH/FileIndxr/releases/latest">
-    <img src="https://img.shields.io/github/v/release/JaredCH/FileIndxr?style=for-the-badge&color=5d69bf" alt="Latest Release">
+  <a href="https://github.com/JaredCH/FileIndxr-by-Codecend/releases/latest">
+    <img src="https://img.shields.io/github/v/release/JaredCH/FileIndxr-by-Codecend?style=for-the-badge&color=5d69bf" alt="Latest Release">
   </a>
-   <a href="https://github.com/JaredCH/FileIndxr/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/JaredCH/FileIndxr?style=for-the-badge&color=41b883" alt="License">
+   <a href="https://github.com/JaredCH/FileIndxr-by-Codecend/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/JaredCH/FileIndxr-by-Codecend?style=for-the-badge&color=41b883" alt="License">
   </a>
-    <a href="https://github.com/JaredCH/FileIndxr/stargazers">
-    <img src="https://img.shields.io/github/stars/JaredCH/FileIndxr?style=for-the-badge&logo=startrek&color=f9a825" alt="Stargazers">
+    <a href="https://github.com/JaredCH/FileIndxr-by-Codecend/stargazers">
+    <img src="https://img.shields.io/github/stars/JaredCH/FileIndxr-by-Codecend?style=for-the-badge&logo=startrek&color=f9a825" alt="Stargazers">
   </a>
 </div>
 
@@ -40,6 +39,7 @@ Ever needed to create a simple text file listing the contents of a directory? Wh
 **FileIndxr** is the solution. It's a fast and simple Windows utility that scans any folder and generates a clean, readable list of its contents based on your exact specifications. No command line, no complex scripts—just a straightforward interface to get the job done.
 
 ---
+
 ### **Screenshot**
 
 <p align="center">
@@ -86,7 +86,7 @@ Getting a perfect file list is as easy as 1-2-3-4:
 
 ### 🚀 **Getting Started**
 
-1.  Go to the [**Releases Page**](https://github.com/JaredCH/FileIndxr/releases).
+1.  Go to the [**Releases Page**](https://github.com/JaredCH/FileIndxr-by-Codecend/releases).
 2.  Download the latest `FileIndxr.exe` or installer.
 3.  Run the application. No complex setup is required!
 
@@ -114,4 +114,4 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 JaredCH (Codecend) – [@JaredCH](https://github.com/JaredCH) – [www.codecend.com](https://www.codecend.com)
 
-Project Link: [https://github.com/JaredCH/FileIndxr](https://github.com/JaredCH/FileIndxr)
+Project Link: [https://github.com/JaredCH/FileIndxr-by-Codecend](https://github.com/JaredCH/FileIndxr-by-Codecend)
